@@ -70,7 +70,7 @@ export default function Home({ posts }) {
           {posts.slice(0, MAX_DISPLAY).map((post) => {
             const { slug, date, title, summary, tags, readingTime, structuredData } = post
             return (
-              <li className="py-4">
+              <li key={post.slug} className="py-4">
                 <article>
                   <div className="border-gray grid grid-cols-1 items-start gap-8 border bg-[#f5f5f8] px-4 py-4 lg:grid-cols-12 dark:border-[#2e2e32] dark:bg-[#202127]">
                     {/* Left sidebar with metadata */}
